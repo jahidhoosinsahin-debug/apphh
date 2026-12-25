@@ -1,0 +1,6 @@
+{
+  "name": "GetCilp",
+  "description": "Screen recorder and screenshot capture app with HD/Full HD quality, audio recording, live timer, gallery library, and automatic 7-day cleanup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
